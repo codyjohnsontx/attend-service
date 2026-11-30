@@ -5,7 +5,7 @@ The words attend-service uses for a motorcycle dealership's service department: 
 ## Work orders and workflows
 
 **Work order**:
-The record of one job on one unit, from the moment the bike is written up until it is closed or cancelled.
+The record of one job on one unit, from the moment the bike is written up until it is closed, or cancelled where its workflow has a Cancelled stage.
 _Avoid_: Ticket, job card, repair order
 
 **Workflow**:
@@ -32,7 +32,7 @@ A marker on a Lean work order that it is waiting on something, used in place of 
 A change of a work order from one workflow to another mid-job. The service writer always picks the stage it lands in, and the change history keeps the switch.
 
 **Cancelled**:
-The stage a work order can be moved to from any stage when the job will not be done.
+The stage a Classic or Detailed work order can be moved to from any stage when the job will not be done.
 
 **Reopen**:
 Moving a closed work order back into work. Only the service manager may reopen.
@@ -90,7 +90,7 @@ _Avoid_: Client, owner
 
 **Unit**:
 The motorcycle a work order is for. A unit may have no customer, as for shop units and trade-ins.
-_Avoid_: Bike, vehicle
+_Avoid_: Vehicle
 
 **VIN match**:
 The link between a unit here and the same unit in Attend's customer records, made by its VIN so both apps mean the same bike.
@@ -119,7 +119,7 @@ The person who may do anything to a work order, and who alone gives warranty app
 
 **Change history**:
 The record of every change made to a work order: who changed what and when. Entries are never edited or deleted (see [ADR 0001](./docs/adr/0001-append-only-work-order-history.md)).
-_Avoid_: Audit trail, log
+_Avoid_: Audit trail
 
 ## Open questions
 
@@ -127,6 +127,7 @@ These were not settled with the owner and are left open here rather than guessed
 
 - Whether screens and the API say "service writer" or Attend's "service advisor" for the same person.
 - Exactly where Waiting on warranty approval sits in the Detailed workflow, and which wait flags the Lean workflow has.
+- Whether the Lean workflow allows Cancelled.
 - Who may cancel a work order, beyond the service manager's right to do anything.
 - What a labour line and a parts line hold (operation, hours, rate, part number, quantity, price, source), and how a part reaches a parts line ([#6](https://github.com/codyjohnsontx/attend-service/issues/6)).
 - What warranty approval covers and how Power Automate carries it ([#13](https://github.com/codyjohnsontx/attend-service/issues/13)).
