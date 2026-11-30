@@ -133,3 +133,5 @@ These were not settled with the project owner and are left open here rather than
 - What warranty approval covers and how Power Automate carries it ([#13](https://github.com/codyjohnsontx/attend-service/issues/13)).
 - Who sends the customer text: attend-service through Attend, or Twilio directly ([#5](https://github.com/codyjohnsontx/attend-service/issues/5)).
 - What a unit records beyond its VIN (year, make, model, mileage in).
+- Who approves additional work on a work order whose unit has no customer, such as a shop unit or trade-in.
+- Whether customer texts are skipped or sent to someone else for a work order whose unit has no customer.

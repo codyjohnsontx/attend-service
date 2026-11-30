@@ -1,6 +1,6 @@
 # Work order history is an append-only change log
 
-Every change to a work order (including a workflow switch) is written to an append-only change log: its rows are never edited or deleted, this is enforced in SQL Server, and the work order's current state is kept alongside the log. The project owner picked the append-only log when asked how history should be kept ([#3](https://github.com/codyjohnsontx/attend-service/issues/3), resolution 2026-11-30).
+Every change to a work order (including a workflow switch) is written to an append-only change log: its rows are never edited or deleted, this will be enforced in SQL Server (the mechanism is still open, see below), and the work order's current state is kept alongside the log. The project owner picked the append-only log when asked how history should be kept ([#3](https://github.com/codyjohnsontx/attend-service/issues/3), resolution 2026-11-30).
 
 ## Considered options
 
