@@ -1,2 +1,3 @@
 # attend-service
-Attend's service-department backend: C#/.NET API, React, SQL Server, Entra ID, Azure
+
+The service-department backend that [Attend](https://github.com/codyjohnsontx/ctxconnect), an AI-ranked shared SMS inbox for dealership service teams, connects to. It is planned as a C#/.NET API with a React front end that manages work orders, parts and customers in SQL Server, signs staff in with Entra ID, sends SMS through Twilio, imports a nightly parts-vendor file and routes warranty approvals through Power Automate. It will be deployed to Azure on free tiers.
