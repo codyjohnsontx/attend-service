@@ -118,7 +118,7 @@ The person who may do anything to a work order, and who alone gives warranty app
 ## History
 
 **Change history**:
-The record of every change made to a work order: who changed what and when. Entries are never edited or deleted (see [ADR 0001](./docs/adr/0001-append-only-work-order-history.md)).
+The record of every change made to a work order: who changed what and when. Its rows are never edited or deleted (see [ADR 0001](./docs/adr/0001-append-only-work-order-history.md)).
 _Avoid_: Audit trail
 
 ## Open questions
