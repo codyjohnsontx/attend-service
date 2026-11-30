@@ -41,7 +41,7 @@ Moving a closed work order back into work. Only the service manager may reopen.
 
 **Line**:
 One item of work or material on a work order. Every line is either a labour line or a parts line and has exactly one payer.
-_Avoid_: Item, entry, job
+_Avoid_: Entry
 
 **Labour line**:
 A line for work a technician does.
@@ -86,7 +86,7 @@ An SMS sent to the customer automatically when an estimate is ready for approval
 
 **Customer**:
 The person who owns a unit and pays for customer pay lines; the same customer Attend knows.
-_Avoid_: Client, owner
+_Avoid_: Client
 
 **Unit**:
 The motorcycle a work order is for. A unit may have no customer, as for shop units and trade-ins.
@@ -123,7 +123,7 @@ _Avoid_: Audit trail
 
 ## Open questions
 
-These were not settled with the owner and are left open here rather than guessed:
+These were not settled with the project owner and are left open here rather than guessed:
 
 - Whether screens and the API say "service writer" or Attend's "service advisor" for the same person.
 - Exactly where Waiting on warranty approval sits in the Detailed workflow, and which wait flags the Lean workflow has.
