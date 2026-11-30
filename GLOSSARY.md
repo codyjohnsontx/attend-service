@@ -1,6 +1,6 @@
 # Service department
 
-The words attend-service uses for a motorcycle dealership's service department: the work orders that carry a bike through the shop, the lines on them and the people who move them. Where Attend already has a word for the same thing (customer, unit, service advisor), this glossary reuses it; on a conflict, this glossary wins for attend-service.
+The words attend-service uses for a motorcycle dealership's service department: the work orders that carry a bike through the shop, the lines on them and the people who move them. Where Attend already has a word for the same thing (customer, unit), this glossary reuses it; on a conflict, this glossary wins for attend-service.
 
 ## Work orders and workflows
 
@@ -73,7 +73,7 @@ The priced lines the service writer puts to the customer before work starts.
 _Avoid_: Quote
 
 **Estimate approval**:
-The customer's yes to an estimate, given either by text (a YES reply or an Approve tap) or by phone or in person, recorded by the service writer with how it was given.
+The customer's yes to an estimate. A text approval (a YES reply or an Approve tap on the estimate text) is recorded automatically with a timestamp; a phone or in-person approval is recorded by the service writer, who notes how it was given.
 
 **Additional work**:
 A new line found once work has started that the customer must approve before it is done.
@@ -101,7 +101,7 @@ A unit the dealership itself owns and works on, with no customer.
 ## People
 
 **Service writer**:
-The person who writes the bike up, opens the work order, builds the estimate, records estimate approval, marks it ready and closes it. Attend calls the same person the service advisor.
+The person who writes the bike up, opens the work order, builds the estimate, records a phone or in-person estimate approval, marks it ready and closes it. Attend calls the same person the service advisor.
 _Avoid_: Writer-up, front desk
 
 **Technician**:
